@@ -1,0 +1,5 @@
+mcp>=1.12,<2
+sqlalchemy>=2
+psycopg2-binary
+uvicorn
+python-multipart
